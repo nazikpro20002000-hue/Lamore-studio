@@ -1,0 +1,11 @@
+{
+  "name": "lamore-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node build.mjs --serve",
+    "build": "node build.mjs"
+  }
+}
