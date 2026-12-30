@@ -32,7 +32,7 @@ export default {
 
   // Контакти. Кнопка з'являється, щойно ви вписали значення.
   contacts: {
-    email: 'nazikpro2000@gmail.com', // 'name@example.com'
+    email: 'nazikpro20002000@gmail.com', // 'name@example.com'
     phone: '0638220418', // '+380…'
     telegram: '', // 'https://t.me/…'
     instagram: '', // 'https://instagram.com/…'
