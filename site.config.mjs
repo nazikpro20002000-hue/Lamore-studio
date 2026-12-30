@@ -23,13 +23,17 @@ export default {
     photo: '', // наприклад 'nazar.webp' у public/assets
     city: { en: '', uk: '', de: '' },
     // Кілька речень про себе для сторінки About
-    bio: { en: '', uk: '', de: '' },
+    bio: {
+      en: 'I develop mobile apps.',
+      uk: 'Займаюся розробкою застосунків.',
+      de: 'Ich entwickle mobile Apps.',
+    },
   },
 
   // Контакти. Кнопка з'являється, щойно ви вписали значення.
   contacts: {
-    email: '', // 'name@example.com'
-    phone: '', // '+380…'
+    email: 'nazikpro2000@gmail.com', // 'name@example.com'
+    phone: '0638220418', // '+380…'
     telegram: '', // 'https://t.me/…'
     instagram: '', // 'https://instagram.com/…'
     youtube: '', // 'https://youtube.com/@…'
